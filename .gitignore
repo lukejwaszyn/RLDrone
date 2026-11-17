@@ -1,0 +1,9 @@
+# macOS / Office / MATLAB clutter
+.DS_Store
+~$*
+*.asv
+slprj/
+
+# Generated print outputs (regenerate with CAD/frame/rldrone_frame.m and the slicing notes)
+CAD/frame/gcode/*.gcode
+CAD/frame/stl/superseded/
