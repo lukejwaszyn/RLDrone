@@ -12,7 +12,7 @@ This project seeks to create an autonomous drone (with all embedded software wri
 - Battery: Zee 4S LiPO Battery, 1500 mAh 14.8 V
 - Trasceiver: nRF24L01+PA+LNA (with 2.4 GHz monopole antenna)
 - Propellers: Readytosky 1045 FPV Props
-- Regulators; SoloGood 2PCs RC 5V 5A Step Down UBEC Module
+- Regulators: SoloGood 2PCs RC 5V 5A Step Down UBEC Module
 
 ## License
 MIT. Feel free to use my work!
