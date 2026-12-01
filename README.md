@@ -1,8 +1,8 @@
-## RLDrone
+# RLDrone
 
 This project seeks to create an autonomous drone (with all embedded software written in Rust, deployed onto an ESP-WROOM-32) created from low-cost COTS components and a PLA+ 3D-printed frame. I am also planning to develop a reinforcement learning policy which will run on an onboard Raspberry Pi 5.
 
-# COMPONENTS
+## Components
 
 - Flight controller: ESP-WROOM-32
 - Flight computer: Raspberry Pi 5
@@ -14,5 +14,5 @@ This project seeks to create an autonomous drone (with all embedded software wri
 - Propellers: Readytosky 1045 FPV Props
 - Regulators; SoloGood 2PCs RC 5V 5A Step Down UBEC Module
 
-# LICENSE
+## License
 MIT. Feel free to use my work!
